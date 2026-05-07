@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Haven - Premium Handmade Cookies</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fas fa-cookie"></i>
+                <span>Sweet Haven</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#featured" class="nav-link">Featured</a></li>
+                <li><a href="#favorites" class="nav-link">Favorites</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="cart.html" class="nav-link cart-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Sweet Haven</h1>
+            <p class="hero-subtitle">Handmade cookies baked with love, topped with dreams</p>
+            <a href="#featured" class="cta-button">Explore Our Cookies</a>
+        </div>
+        <div class="hero-decoration">
+            <div class="cookie-float cookie-1">🍪</div>
+            <div class="cookie-float cookie-2">🍪</div>
+            <div class="cookie-float cookie-3">🍪</div>
+        </div>
+    </section>
+
+    <!-- Featured Cookies Section -->
+    <section id="featured" class="featured-section">
+        <div class="section-header">
+            <h2>Featured Collections</h2>
+            <p>Our most loved handmade creations</p>
+        </div>
+        <div class="featured-grid">
+            <div class="cookie-card" data-id="1" data-name="Chocolate Chip Dream" data-price="4.99" data-rating="4.8">
+                <div class="cookie-image">🍪</div>
+                <div class="cookie-info">
+                    <h3>Chocolate Chip Dream</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-number">(342)</span>
+                    </div>
+                    <p class="description">Classic butter cookies loaded with premium chocolate chips</p>
+                    <div class="price-section">
+                        <span class="price">$4.99</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(1, 'Chocolate Chip Dream', 4.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cookie-card" data-id="2" data-name="Strawberry Bliss" data-price="5.49" data-rating="4.9">
+                <div class="cookie-image">🍓</div>
+                <div class="cookie-info">
+                    <h3>Strawberry Bliss</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-number">(298)</span>
+                    </div>
+                    <p class="description">Fresh strawberry and white chocolate fusion</p>
+                    <div class="price-section">
+                        <span class="price">$5.49</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(2, 'Strawberry Bliss', 5.49)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cookie-card" data-id="3" data-name="Lavender Dream" data-price="5.99" data-rating="4.7">
+                <div class="cookie-image">💜</div>
+                <div class="cookie-info">
+                    <h3>Lavender Dream</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-number">(215)</span>
+                    </div>
+                    <p class="description">Delicate lavender with honey glazed edges</p>
+                    <div class="price-section">
+                        <span class="price">$5.99</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(3, 'Lavender Dream', 5.99)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cookie-card" data-id="4" data-name="Caramel Crunch" data-price="4.49" data-rating="4.9">
+                <div class="cookie-image">🧁</div>
+                <div class="cookie-info">
+                    <h3>Caramel Crunch</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-number">(567)</span>
+                    </div>
+                    <p class="description">Buttery cookies with crunchy caramel bits</p>
+                    <div class="price-section">
+                        <span class="price">$4.49</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(4, 'Caramel Crunch', 4.49)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Favorites Section -->
+    <section id="favorites" class="favorites-section">
+        <div class="section-header">
+            <h2>Customer Favorites</h2>
+            <p>What our sweetest fans adore</p>
+        </div>
+        <div class="favorites-grid">
+            <div class="favorite-item">
+                <div class="favorite-badge">⭐ #1</div>
+                <div class="favorite-icon">🥰</div>
+                <h3>Triple Chocolate Delight</h3>
+                <p>Dark, milk, and white chocolate in one perfect cookie</p>
+                <span class="favorite-price">$6.99</span>
+            </div>
+            <div class="favorite-item">
+                <div class="favorite-badge">⭐ #2</div>
+                <div class="favorite-icon">🍋</div>
+                <h3>Lemon Sunshine</h3>
+                <p>Bright and zesty with real lemon juice and zest</p>
+                <span class="favorite-price">$5.49</span>
+            </div>
+            <div class="favorite-item">
+                <div class="favorite-badge">⭐ #3</div>
+                <div class="favorite-icon">🍓</div>
+                <h3>Berry Meadow</h3>
+                <p>Mixed berries with vanilla cream filling</p>
+                <span class="favorite-price">$5.99</span>
+            </div>
+            <div class="favorite-item">
+                <div class="favorite-badge">⭐ #4</div>
+                <div class="favorite-icon">☕</div>
+                <h3>Espresso Elegance</h3>
+                <p>Rich coffee flavor with dark chocolate chunks</p>
+                <span class="favorite-price">$5.49</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-header">
+            <h2>Customer Reviews</h2>
+            <p>Real love from our sweet community</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="avatar">😊</div>
+                        <div>
+                            <h4>Sarah M.</h4>
+                            <span class="review-date">2 weeks ago</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="review-text">"These cookies are absolutely divine! The texture is perfect - crispy outside, soft inside. I've ordered three times already!"</p>
+                <span class="review-product">🏷️ Chocolate Chip Dream</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="avatar">🥰</div>
+                        <div>
+                            <h4>James L.</h4>
+                            <span class="review-date">1 month ago</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="review-text">"Gave these as a gift and everyone loved them. The packaging is so pretty and the cookies taste homemade and fresh!"</p>
+                <span class="review-product">🏷️ Lavender Dream</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="avatar">💕</div>
+                        <div>
+                            <h4>Emma R.</h4>
+                            <span class="review-date">3 weeks ago</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="review-text">"Finally found cookies that taste like my grandmother used to make! Worth every penny. Can't wait for the next order!"</p>
+                <span class="review-product">🏷️ Caramel Crunch</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="avatar">😍</div>
+                        <div>
+                            <h4>Michael T.</h4>
+                            <span class="review-date">5 days ago</span>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="review-text">"My kids request these for their lunch boxes every day. Sweet Haven is now a household name in our family!"</p>
+                <span class="review-product">🏷️ Strawberry Bliss</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Sweet Haven</h4>
+                <p>Handmade cookies baked with love and the finest ingredients</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sweet Haven. All rights reserved. Baked with love. 🍪</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
